@@ -1,0 +1,14 @@
+{
+  "name": "cppjieba",
+  "version": "5.6.7",
+  "description": "C++ port of the jieba Chinese text segmentation library",
+  "homepage": "https://github.com/yanyiwu/cppjieba",
+  "license": "MIT",
+  "dependencies": [
+    "limonp",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    }
+  ]
+}
